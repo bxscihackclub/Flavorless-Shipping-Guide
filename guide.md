@@ -1,10 +1,10 @@
 # Guide to Shipping to Flavorless
-if you want to ship a project to [flavorless](https://flavorless.hackclub.com/), you need to publish a website in some way. in this case we're using github pages since it's the easiest.
+If you want to ship a project to [flavorless](https://flavorless.hackclub.com/), you need to publish a website in some way. In this case, we're using GitHub pages since it's the easiest.
 
 ## Github
-Make sure you have a github account and create a [new repository](https://github.com/new)!
+Make sure you have a GitHub account, and create a [new repository](https://github.com/new)!
 
-Once you've named and created a new repository, create a new file called **index.html**. This should be one file with your html code and will be used to display your website.
+Once you've named and created a new repository, create a new file called **index.html**. This should be one file with your HTML code and will be used to display your website.
 
 ## Github Pages
 Once you have the file in your repository, head over to your **settings** tab and look for the **pages** tab.
